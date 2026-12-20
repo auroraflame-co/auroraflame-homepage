@@ -1,0 +1,1 @@
+sitemap:http://www.auroraflame.com/sitemap.xml

@@ -1,0 +1,620 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+<head>
+<title>AURORA</title>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1" />
+<meta name="viewport" content="width=device-width, height=device-height, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0" class="viewPort"/>
+<meta content='AURORA - A HOPE FOR SOMEONE' name='description'/>    
+<meta property="og:type" content="website">
+<meta property="og:title" content="AURORA">
+<meta property="og:description" content="AURORA FLAME">
+<meta property="og:image" content="img/logo.jpg">
+<meta property="og:url" content="index_eng.html">
+<link rel="stylesheet" type="text/css" href="css/common.css" />
+<link rel="stylesheet" type="text/css" href="css/layout.css" />
+<link rel="stylesheet" type="text/css" href="css/main.css" />
+<link rel="stylesheet" type="text/css" href="css/jquery.bxslider.css" />
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery-ui.js"></script>
+<script type="text/javascript" src="js/jquery.easing.1.3.js"></script>
+<script type="text/javascript" src="js/jquery.placeholder.js"></script>
+<script type="text/javascript" src="js/jquery.bxslider.js"></script>
+<script type="text/javascript" src="js/util.js"></script>
+<!--[if ie]>
+<script type="text/javascript" src="js/respond.min.js"></script>
+<![endif]-->
+<script>
+		document.title = "AURORA";
+		top.document.title = "AURORA - HOPE FOR SOMEONE";
+</script>
+<script language="javascript">
+var slider;
+$(document).ready(function(){
+	slider = $('.visual_slider').bxSlider({
+		controls: true,
+		pager: false,
+		auto: true,
+		speed: 700,
+		pause: 7000,
+		prevSelector: '.visual_next_prev',
+		nextSelector: '.visual_next_prev',
+		prevText: '이전 메인 배너 보기',
+		nextText: '다음 메인 배너 보기',
+		startText: '메인 배너 자동넘김 시작',
+		stopText: '메인 배너 자동넘김 중지'
+		/*autoControls: true,
+		autoControlsCombine: true,
+		autoControlsSelector: '.visual_controls',*/
+	});
+	$('.bx-stop').on('click', function(e){
+		e.preventDefault();
+		if( $(this).hasClass('on') ) {
+			slider.startAuto();
+		} else {;
+			slider.stopAuto();
+		}
+		$(this).toggleClass('on');
+	});
+});
+</script> 
+<script async defer  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCSMP-n2nHLgCWSco-hQ8xfgSBd8PEtNUU&callback=initMap"></script>
+<script type="text/javascript">
+var map;
+function initMap() {
+	var myLatLng = {lat: 37.608937, lng: 126.724735};
+	var map = new google.maps.Map(document.getElementById('map_canvas'), {
+    center: {lat: 37.608937, lng: 126.724735},
+    zoom: 16,
+	center: myLatLng
+  });
+var marker = new google.maps.Marker({
+    position: myLatLng,
+    map: map,
+    title: 'AURORA'
+  });
+}
+</script>
+</head>
+<body>
+<div id="wrap">
+	<!-- HEADER -->
+	<div id="header">
+		<div class="util">
+			<div>
+				<div class="link">
+					<a href="#" target="_self" title=""><span>ENG</span></a>
+					<a class="language" href="index.html" target="_self" title="">KOR</a>
+				</div>
+			</div>
+		</div>
+		<div class="h_group">
+			<span class="bg"></span>
+			<div>
+				<h1><a href="index_eng.html" class="logo_link"><img src="img/logo.jpg"></a></h1>
+				<a href="#offcanvas" class="btn_offcanvas" id="offcanvas"><img src="img/btn_gnb.gif" alt="전체메뉴 열기/닫기"></a>
+				<div id="gnb">
+					<button class="btn_offcanvas_close" type="button">Quick Menu Close</button>
+					<ul>
+						<li><a href="company_ceo_eng.html"><span>Company</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>Company</dt>
+											<dd>Offer you "Creative Technical solution & Perfection" with a step faster.</dd>
+										</dl>
+										<div class="sub_inner1">
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="company_ceo_eng.html">CEO Greeting</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="company_ceo_eng.html">CEO Greeting</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="company_introduction_eng.html">Introduction</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="company_introduction_eng.html">Introduction</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div3">
+													<ul>
+														<li class="item1"><a class="one-depth" href="company_organization_eng.html">Organization</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="company_organization_eng.html">Organization</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div4">
+													<ul>
+														<li class="item1"><a class="one-depth" href="company_directions_eng.html">Directions</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="company_directions_eng.html">Directions</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="industry" id="TOP-MENU-SOLUTION"></li>
+						<li><a href="business_raw_material_supply_eng.html"><span>Business</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>Business</dt>
+											<dd>Polymer Functionalizing(Flame retarding, Facilitation, Functionalization)</dd>
+										</dl>
+										<div>
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="business_raw_material_supply_eng.html">Raw Material Supply</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="business_raw_material_supply_eng.html">Raw Material Supply</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="business_cowork_eng.html">Cowork</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="business_cowork_eng.html">Cowork</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+													 <li class="div3">
+													 <ul>
+														<li class="item1"><a class="one-depth" href="business_flame_retardant_eng.html">Flame Retardant</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="business_flame_retardant_eng.html">Flame Retardant</a></li>
+															</ul>
+														</li>
+													</ul>
+													 <li class="div4">
+													 <ul>
+														<li class="item1"><a class="one-depth" href="business_technical_support_eng.html">Technical Support</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="business_technical_support_eng.html">Technical Support</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li><a href="product_flame_retardants_eng.html"><span>Product</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>Product</dt>
+											<dd>Flame retardant, Additive, Functional Masterbatch, Functional Plasticizer</dd>
+										</dl>
+										<div>
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="product_flame_retardants_eng.html">Flame Retardants</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="product_flame_retardants_eng.html">Flame Retardants</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="product_flame_retardant_masterbatch_eng.html">Flame Retardant Masterbatch</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="product_flame_retardant_masterbatch_eng.html">Flame Retardant Masterbatch</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div3">
+													<ul>
+														<li class="item1"><a class="one-depth" href="product_additives_eng.html">Additives</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="product_additives_eng.html">Additives</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div4">
+													<ul>
+														<li class="item1"><a class="one-depth" href="product_synergist_of_flame_retardant_eng.html">Synergist of Flame Retardant</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="product_synergist_of_flame_retardant_eng.html">Synergist of Flame Retardant</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li ><a href="customer_sitemap_eng.html"><span>Support</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>Support</dt>
+											<dd>Do you want Sustainable Product Development? Just inquire right now!</dd>
+										</dl>
+										<div>
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="customer_inquiry_eng.html">Inquiry</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="customer_inquiry_eng.html">Inquiry</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="customer_sitemap_eng.html">Site Map</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="customer_sitemap_eng.html">Site Map</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="customer_email_eng.html">Rejection of E-mail Collection</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="customer_email_eng.html">Rejection of E-mail Collection</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div3">
+													<ul>
+														<li class="item1"><a class="one-depth" href="customer_privacy_policy_eng.html">Privacy Policy</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="customer_privacy_policy_eng.html">Privacy Policy</a></li>
+																<li><a href="customer_access_terms_eng.html">Access Terms</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li ><a href="#"><span>Quick Menu</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>Quick Menu</dt>
+											<dd>You can see the entire site menu.</dd>
+										</dl>
+										<div>
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="company_ceo_eng.html">Company</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a  class="one-depth" href="company_ceo_eng.html">CEO Greeting</a></li>
+																<li><a  class="one-depth" href="company_introduction_eng.html">Introduction</a></li>
+																<li><a  class="one-depth" href="company_organization_eng.html">Organization</a></li>
+																<li><a  class="one-depth" href="company_directions_eng.html">Directions</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="business_raw_material_supply_eng.html">Business</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="business_raw_material_supply_eng.html">Raw Material Supply</a></li>
+																<li><a href="business_cowork_eng.html">Cowork</a></li>
+																<li><a href="business_flame_retardant_eng.html">Flame Retardant</a></li>
+																<li><a href="business_technical_support_eng.html">Technical Support</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div3">
+													<ul>
+														<li class="item1"><a class="one-depth" href="product_flame_retardants_eng.html">Product</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="product_flame_retardants_eng.html">Flame Retardants</a></li>
+																<li><a href="product_flame_retardant_masterbatch_eng.html">Flame Retardant Masterbatch</a></li>
+																<li><a href="product_additives_eng.html">Additives</a></li>
+																<li><a href="product_synergist_of_flame_retardant_eng.html">Synergist of Flame Retardant</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div4">
+													<ul>
+														<li class="item1"><a class="one-depth" href="customer_sitemap_eng.html">Support</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="customer_inquiry_eng.html">Inquiry</a></li>
+																<li><a href="customer_sitemap_eng.html">Site Map</a></li>
+																<li><a href="customer_email_eng.html">Rejection of E-mail Collection</a></li>
+																<li><a href="customer_privacy_policy_eng.html">Privacy Policy</a></li>
+																<li><a href="customer_access_terms_eng.html">Access Terms</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+					</ul>
+					<button class="btn_offcanvas_close" type="button">Quick Menu Close</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- /HEADER -->
+	<!-- COTAINTER -->
+	<div id="container">
+		<!-- CONTENTS -->
+		<div id="contents" class="main">
+			<div class="visual">
+				<div class="visual_controls">
+					<a href="#bx-stop-play" class="bx-stop" id="bx-stop-play">main banner auto next stop/start</a>
+				</div>
+				<div class="visual_next_prev"></div>
+				<ul class="visual_slider">
+					<li>
+						<div class="visual_inner">
+							<img src="img/main01.jpg" alt="#" />
+							<div class="visual_txt">
+								<h2>Join in Product Development<br>We offer Right-Solution</h2>
+								<p>Under sharing your desired condition, we arrange project finishing in order</p>
+							</div>
+						</div>
+					</li>
+					<li>
+						<div class="visual_inner">
+							<img src="img/main02.jpg" alt="#" />
+							<div class="visual_txt">
+								<h2>We find out and provide<br>the right materials you want</h2>
+								<p>Taking advantage of gloval networks, supply what you want ASAP</p>
+							</div>
+						</div>
+					</li>
+					<li>
+						<div class="visual_inner">
+							<img src="img/main03.jpg" alt="#" />
+							<div class="visual_txt">
+								<h2>Do you want eco-friendly products?<br>So then, It is AURORA FLAME!</h2>
+								<p>If you want ECO-friendly products, as requested, we give you right solution</p>
+							</div>
+						</div>
+					</li>
+				</ul>
+			</div>
+			<div class="cont1">
+				<div class="industry">
+					<a href="company_ceo_eng.html">
+					<h2>Company</h2>
+					<p class="sub_title">AURORA FLAME, we will become your HOPE!</p>
+					<p class="cont">In order to arrive at the solution about optimized results you want, AURORA FLAME will be part of your business project from start to finish.</p>
+					</a>
+				</div>
+				<div class="business">
+					<a href="business_raw_material_supply_eng.html">
+					<h2>Business</h2>
+					<p class="sub_title">Project cooperation, Technical support</p>
+					<p class="cont">AURORA plays a leading role in Flame retardants, Functional additives sourcing, New material development, Masterbtch design & Technical support for you</p>
+					</a>
+				</div>
+			</div>
+			<div class="cont2">
+				<div>
+					<h2>
+						<span class="bg_left"></span>
+						<span class="bg_right"></span>
+						<span class="title"><strong>Main Product</strong> - Flame retardant, Functional additives, Technical support</span>
+					</h2>
+					<ul class="solution_list">
+						<li class="list1">
+							<a href="product_flame_retardants_eng.html">
+								<strong>Flame Retardants</strong>
+								<p><span>AURORA FLAME gives you choice methods for your Project complete</span></p>
+							</a>
+						</li>
+						<li class="list2">
+							<a href="product_flame_retardant_masterbatch_eng.html">
+								<strong>Flame Retardant Masterbatch</strong>
+								<p><span>Offer a variety of special functionalities to your polymer</span></p>
+							</a>
+						</li>
+						<li class="list3">
+							<a href="product_additives_eng.html">
+								<strong>Additives</strong>
+								<p><span>Cncentrate desired functional Materials on selected polymers</span></p>
+							</a>
+						</li>
+						<li class="list4">
+							<a href="product_synergist_of_flame_retardant_eng.html">
+								<strong>Synergist of_Flame Retardant</strong>
+								<p><span>Offer Flame retarding & ECO-friendly plastizers to products</span></p>
+							</a>
+						</li>
+
+					</ul>
+				</div>
+			</div>
+		</div>
+		<!-- /CONTENTS -->
+	</div>
+	<!-- /COTAINTER -->
+	<!-- FOOTER -->
+	<div id="footer">
+		<div class="footer_top">
+			<div class="box_area">
+				<div class="box">
+					<div class="map" id="map_canvas">
+					</div>
+					<div class="info">
+						<div class="inner">
+							<div class="items">
+							<div class="subject">Contact</div>
+								<div class="item">
+									<ul>
+										<li class="t">Address</li>
+										<li><span class="br">1311, 31, 19-Beongil, Yangdo-Ro, Gimpo-Si, Gyeongki-Do, korea</span></li>
+									</ul>
+								</div>
+								<div class="item">
+									<ul>
+										<li class="t">Tel</li>
+										<li>+82 31 998 9918<span> / FAX : +82 31 935 0125</span></li>
+									</ul>
+								</div>
+								<div class="item">
+									<ul>
+										<li class="t">E-mail</li>
+										<li><a href="mailto:auroraflame@naver.com">auroraflame@naver.com</a></li>
+									</ul>
+								</div>
+								<div class="item location">
+									<ul>
+										<li class="t">Info</li>
+										<li>Please contact us, we will get back to you shortly.</li>
+									</ul>
+								</div>
+							</div>
+							<div class="inquiry">
+								<div class="subject">Inquiry</div>
+								<SCRIPT LANGUAGE="JavaScript">
+								<!--
+								function chkMailFrm() {
+								 var f = document.formmail;
+								 if (!f.senduser.value) {
+								  alert("이름을 입력해주세요");
+								  f.senduser.focus();
+								  return false;
+								 }
+								 if (!f.phone.value) {
+								  alert("전화번호을 입력해주세요");
+								  f.phone.focus();
+								  return false;
+								 }
+								 if (!f.email.value) {
+								  alert("이메일을 입력해주세요");
+								  f.email.focus();
+								  return false;
+								 }
+								 alert("auroraflame@naver.com으로 메일을 발송해 주시기 바랍니다.");
+								 return false;
+								}
+								</SCRIPT>
+								<form name="formmail" method="get" action="#" onSubmit="return chkMailFrm()">
+								<a name=01></a>
+								<table border="0" cellspacing="0" summary="" class="t_contact">
+									<caption></caption>
+									<colgroup>
+										<col width="80">
+										<col width="">
+									</colgroup>
+									<tbody>
+										<tr>
+											<th>Name</th>
+											<td class="name">
+												<input type="text" name="senduser">
+											</td>
+										</tr>
+										<tr>
+											<th>Tel</th>
+											<td class="tel">
+												<input type="text" name="phone">
+											</td>
+										</tr>
+										<tr>
+											<th>E-mail</th>
+											<td class="email">
+												<input type="text" name="email" ></>
+											</td>
+										</tr>
+										<tr>
+											<th>Inquiry</th>
+											<td class="content">
+											<textarea name="body"></textarea>
+											</td>
+										</tr>
+									</tbody>
+								</table>
+								<div class="btns">
+									<input type="submit" name="submit" value="SEND">		
+								</div>
+								</fieldset>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="footer_bottom">
+			<div class="footer_bottom_inner">
+				<h2><img src="img/foot_logo.jpg"></h2>
+				<div class="infoBox">
+					<div class="info">
+						<p>AURORA FLAME Co.,  Ltd.　｜　CEO : Tong Hun-goo　｜　License : 505-81-85143<br>
+						Address : 1311, 31, 19-Beongil, Yangdo-Ro, Gimpo-Si, Gyeongki-Do, korea<br>
+						Privacy Policy : Tong Hun-goo<br><br>
+						COPYRIGHT(C) AURORA ALL RIGHTS RESERVED</p>
+					</div>
+				</div>
+				<div class="topbt"><a href="#"><img src="img/topbt.gif"></a></div>
+			</div>
+		</div>
+	</div>      
+	<!-- /FOOTER -->
+</div>
+</body>
+</html>

@@ -1,0 +1,583 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+<head>
+<title>AURORA</title>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1" />
+<meta name="viewport" content="width=device-width, height=device-height, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0" class="viewPort"/>
+<meta content='AURORA - A HOPE FOR SOMEONE' name='description'/>    
+<meta property="og:type" content="website">
+<meta property="og:title" content="AURORA">
+<meta property="og:description" content="AURORA FLAME">
+<meta property="og:image" content="img/logo.jpg">
+<meta property="og:url" content="index.html">
+<link rel="stylesheet" type="text/css" href="css/common.css" />
+<link rel="stylesheet" type="text/css" href="css/layout.css" />
+<link rel="stylesheet" type="text/css" href="css/introduction.css" />
+<link rel="stylesheet" type="text/css" href="css/jquery.bxslider.css" />
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery-ui.js"></script>
+<script type="text/javascript" src="js/jquery.easing.1.3.js"></script>
+<script type="text/javascript" src="js/jquery.placeholder.js"></script>
+<script type="text/javascript" src="js/jquery.bxslider.js"></script>
+<script type="text/javascript" src="js/util.js"></script>
+<!--[if ie]>
+<script type="text/javascript" src="js/respond.min.js"></script>
+<![endif]-->
+<script>
+		document.title = "AURORA";
+		top.document.title = "AURORA - HOPE FOR SOMEONE";
+</script>
+<script async defer  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCSMP-n2nHLgCWSco-hQ8xfgSBd8PEtNUU&callback=initMap"></script>
+<script type="text/javascript">
+var map;
+function initMap() {
+	var myLatLng = {lat: 37.608937, lng: 126.724735};
+	var map = new google.maps.Map(document.getElementById('map_canvas'), {
+    center: {lat: 37.608937, lng: 126.724735},
+    zoom: 16,
+	center: myLatLng
+  });
+var marker = new google.maps.Marker({
+    position: myLatLng,
+    map: map,
+    title: 'AURORA'
+  });
+}
+</script>
+</head>
+<body>
+<div id="wrap">
+	<!-- HEADER -->
+	<div id="header">
+		<div class="util">
+			<div>
+				<div class="link">
+					<a href="#" target="_self" title=""><span>KOR</span></a>
+					<a class="language" href="index_eng.html" target="_self" title="">ENG</a>
+				</div>
+			</div>
+		</div>
+		<div class="h_group">
+			<span class="bg"></span>
+			<div>
+				<h1><a href="index.html" class="logo_link"><img src="img/logo.jpg"></a></h1>
+				<a href="#offcanvas" class="btn_offcanvas" id="offcanvas"><img src="img/btn_gnb.gif" alt="전체메뉴 열기/닫기"></a>
+				<div id="gnb">
+					<button class="btn_offcanvas_close" type="button">전체메뉴 닫기</button>
+					<ul>
+						<li><a href="company_ceo.html"><span>회사소개</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>회사소개</dt>
+											<dd>"기술적 창조성"을 기초로 한 발 빠르게, 끝은 완벽하게 만들어드립니다.</dd>
+										</dl>
+										<div class="sub_inner1">
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="company_ceo.html">CEO인사말</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="company_ceo.html">CEO인사말</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="company_introduction.html">회사소개</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="company_introduction.html">회사소개</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div3">
+													<ul>
+														<li class="item1"><a class="one-depth" href="company_organization.html">조직구성</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="company_organization.html">조직구성</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div4">
+													<ul>
+														<li class="item1"><a class="one-depth" href="company_directions.html">오시는길</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="company_directions.html">오시는길</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="industry" id="TOP-MENU-SOLUTION"></li>
+						<li><a href="business_raw_material_supply.html"><span>사업분야</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>사업분야</dt>
+											<dd>고분자의 난연화, 기능화, 간편화에 맞도록 설계 및 개발하고 있습니다.</dd>
+										</dl>
+										<div>
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="business_raw_material_supply.html">원료공급</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="business_raw_material_supply.html">원료공급</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="business_cowork.html">프로젝트 협업</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="business_cowork.html">프로젝트 협업</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+													 <li class="div3">
+													 <ul>
+														<li class="item1"><a class="one-depth" href="business_flame_retardant.html">신규 난연제 개발</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="business_flame_retardant.html">신규 난연제 개발</a></li>
+															</ul>
+														</li>
+													</ul>
+													 <li class="div4">
+													 <ul>
+														<li class="item1"><a class="one-depth" href="business_technical_support.html">기술적 지원</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="business_technical_support.html">기술적 지원</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li><a href="product_flame_retardants.html"><span>상품소개</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>상품소개</dt>
+											<dd>분야별 난연제, 고분자용 첨가제, 기능성 마스터배치, 기능성 가소제</dd>
+										</dl>
+										<div>
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="product_flame_retardants.html">난연제</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="product_flame_retardants.html">난연제</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="product_flame_retardant_masterbatch.html">플라스틱/코팅용 첨가제</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="product_flame_retardant_masterbatch.html">플라스틱/코팅용 첨가제</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div3">
+													<ul>
+														<li class="item1"><a class="one-depth" href="product_additives.html">기능성 마스터배치</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="product_additives.html">기능성 마스터배치</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div4">
+													<ul>
+														<li class="item1"><a class="one-depth" href="product_synergist_of_flame_retardant.html">기능성 가소제</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="product_synergist_of_flame_retardant.html">기능성 가소제</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li><a href="esg_management_system.html"><span>ESG</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>ESG</dt>
+											<dd>인간사회와 지구환경을 지켜나갈 수 있도록 하는 오로라플레임 경영활동의 지침입니다</dd>
+										</dl>
+										<div>
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="esg_doctrine.html">ESG 경영</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="esg_doctrine.html">ESG 경영 강령</a></li>
+																<li><a href="esg_management_system.html">지속가능경영</a></li>
+																<li><a href="esg_compliance.html">컴플라이언스경영</a></li>
+																<li><a href="esg_ethical.html">윤리경영</a></li>
+																<li><a href="esg_green_management.html">환경안전경영</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="esg_social_contribution.html">사회공헌</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="esg_social_contribution.html">사회공헌</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div3">
+													<ul>
+														<li class="item1"><a class="one-depth" href="esg_cooperation.html">동반성장</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="esg_cooperation.html">상생협력</a></li>
+																<li><a href="esg_fair_trade.html">공정거래</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div4">
+													<ul>
+														<li class="item1"><a class="one-depth" href="esg_ipr.html">지식재산권보호</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="esg_ipr.html">지식재산권보호</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li ><a href="customer_sitemap.html"><span>고객지원</span></a>
+							<div class="sub_menu">
+								<div>
+									<div class="inner">
+										<dl>
+											<dt>고객지원</dt>
+											<dd>제품 개발을 원하십니까? 지금 바로 문의 하십시오.</dd>
+										</dl>
+										<div>
+											<ul>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="customer_inquiry.html">문의하기</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="customer_inquiry.html">문의하기</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div1">
+													<ul>
+														<li class="item1"><a class="one-depth" href="customer_sitemap.html">사이트맵</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="customer_sitemap.html">사이트맵</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div2">
+													<ul>
+														<li class="item1"><a class="one-depth" href="customer_email.html">이메일수집거부</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="customer_email.html">이메일수집거부</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+												<li class="div3">
+													<ul>
+														<li class="item1"><a class="one-depth" href="customer_privacy_policy.html">방침 및 약관</a></li>
+														<li class="two-depth">
+															<ul>
+																<li><a href="customer_privacy_policy.html">개인정보처리방침</a></li>
+																<li><a href="customer_access_terms.html">이용약관</a></li>
+															</ul>
+														</li>
+													</ul>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</li>
+					</ul>
+					<button class="btn_offcanvas_close" type="button">전체메뉴 닫기</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- /HEADER -->
+	<!-- SUB VISUAL -->
+	<div class="sub_visual type1">
+		<div>
+			<h2>사업분야</h2>
+		</div>
+	</div>
+	<!-- /SUB VISUAL -->
+	<!-- COTAINTER -->
+	<div id="container">
+		<div class="wrap">
+			<!-- LNB -->
+			<div id="lnb">
+				<ul>
+					<!-- 전체 서브메뉴
+					<li class='nosub'><a href="company_ceo.html"><span>CEO 인사말</span></a></li>
+					<li class='nosub'><a href="company_introduction.html"><span>회사소개</span></a></li>
+					<li class='nosub'><a href="company_organization.html"><span>조직구성</span></a></li>
+					<li class='nosub'><a href="company_directions.html"><span>오시는길</span></a></li>
+					-->
+					<li class='nosub'><a href="business_raw_material_supply.html"><span>원료공급</span></a></li>
+					<li class='nosub'><a href="business_cowork.html"><span>프로젝트 협업</span></a></li>
+					<li class='nosub'><a href="business_flame_retardant.html"><span>신규 난연제 개발</span></a></li>
+					<li class='current'><a href="business_technical_support.html"><span>기술적 지원</span></a></li>
+					<!--
+					<li class='nosub'><a href="product_flame_retardants.html"><span>난연제</span></a></li>
+					<li class='nosub'><a href="product_flame_retardant_masterbatch.html"><span>플라스틱/코팅용 첨가제</span></a></li>
+					<li class='nosub'><a href="product_additives.html"><span>기능성 마스터배치</span></a></li>
+					<li class='nosub'><a href="product_synergist_of_flame_retardant.html"><span>기능성 가소제</span></a></li>
+					<li class='nosub'><a href="customer_sitemap.html"><span>사이트맵</span></a></li>
+					<li class='nosub'><a href="customer_email.html"><span>이메일 수집거부</span></a></li>
+					<li class='nosub'><a href="customer_privacy_policy.html"><span>개인정보처리방침</span></a></li>
+					<li class='nosub'><a href="customer_access_terms.html"><span>이용약관</span></a></li>
+					-->
+				</ul>
+			</div>
+			<!-- /LNB -->
+			<!-- CONTENTS -->
+			<div id="contents">
+				<div class="location">
+					<a href="index.html" class="depth1"><span>HOME</span></a>
+					<a href="business_raw_material_supply.html" class="depth2"><span>사업분야</span></a>
+					<a href="business_technical_support.html" class="current"><span>기술적 지원</span></a>
+				</div>
+				<h3>기술적 지원</h3>
+				<div class="section societyview1">
+					<div class="article_top">
+						<h4 class="tit">Technical support</h4>
+						<p class="txt">신제품 개발에 대한 기술적 지원을 드리고 있으며, 개발의 문제점을 파악하여 경쟁사보다 한 발 빠르게 프로젝트를 완성할 수 있도록 도와드립니다.<br><br><br></p>
+						<h4 class="tit">Process</h4>
+						<p class="txt">
+							<table width="680" border="0" cellspacing="0" cellpadding="0">
+								<tr>
+									<td width="40%" height="50" align="center" valign="middle" bgcolor="#8a55a2"><font color="#ffffff"><b>기술적지원 요청</b></font></td>
+									<td><img src="img/process_arrow.jpg" width="10" height="50" /></td>
+									<td width="%"></td>
+									<td width="40%" align="center" valign="middle" bgcolor="#8a55a2"><font color="#ffffff"><b>연구소 미팅</b></font></td>
+									<td><img src="img/process_arrow.jpg" width="10" height="50" /></td>
+								</tr>
+								<tr>
+									<td height="30" ></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+								</tr>
+								<tr>
+									<td width="40%" height="50" align="center" valign="middle" bgcolor="#8a55a2"><font color="#ffffff"><b>해결방안 도출</b></font></td>
+									<td><img src="img/process_arrow.jpg" width="10" height="50" /></td>
+									<td width="%"></td>
+									<td width="40%" align="center" valign="middle" bgcolor="#8a55a2"><font color="#ffffff"><b>해결방안 테스트</b></font></td>
+									<td><img src="img/process_arrow.jpg" width="10" height="50" /></td>
+								</tr>
+								<tr>
+									<td height="30" ></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+								</tr>
+								<tr>
+									<td width="40%" height="50" align="center" valign="middle" bgcolor="#8a55a2"><font color="#ffffff"><b>테스트결과의<br>추가 지원확인</b></font></td>
+									<td></td>
+									<td width="%"></td>
+									<td></td>
+									<td></td>
+								</tr>
+							</table>  
+							<br>고객님이 기술적지원을 요청하시면 연구소미팅을 통하여 해결방안을 도출하고, 해결방안에 대한 테스트를 거친 후 추가적인 지원을 확인하게 됩니다.
+						</p>
+					</div>
+				</div>
+			</div>
+			<!-- /CONTENTS -->
+		</div>
+	</div>
+	<!-- /COTAINTER -->
+	<!-- FOOTER -->
+	<div id="footer">
+		<div class="footer_top">
+			<div class="box_area">
+				<div class="box">
+					<div class="map" id="map_canvas">
+					</div>
+					<div class="info">
+						<div class="inner">
+							<div class="items">
+							<div class="subject">Contact</div>
+								<div class="item">
+									<ul>
+										<li class="t">주　소</li>
+										<li><span class="br">경기도 김포시 양도로 19번길 31, 아도니스의꿈2차, 1311호 </span></li>
+									</ul>
+								</div>
+								<div class="item">
+									<ul>
+										<li class="t">연락처</li>
+										<li>031-998-9918<span> / 팩스 : 031-935-0125</span></li>
+									</ul>
+								</div>
+								<div class="item">
+									<ul>
+										<li class="t">이메일</li>
+										<li><a href="mailto:auroraflame@naver.com">auroraflame@naver.com</a></li>
+									</ul>
+								</div>
+								<div class="item location">
+									<ul>
+										<li class="t">안　내</li>
+										<li>문의하기를 하시면 최대한 빠른시간 안에 연락드리겠습니다.</li>
+									</ul>
+								</div>
+							</div>
+							<div class="inquiry">
+								<div class="subject">Inquiry</div>
+								<SCRIPT LANGUAGE="JavaScript">
+								<!--
+								function chkMailFrm() {
+								 var f = document.formmail;
+								 if (!f.senduser.value) {
+								  alert("이름을 입력해주세요");
+								  f.senduser.focus();
+								  return false;
+								 }
+								 if (!f.phone.value) {
+								  alert("전화번호을 입력해주세요");
+								  f.phone.focus();
+								  return false;
+								 }
+								 if (!f.email.value) {
+								  alert("이메일을 입력해주세요");
+								  f.email.focus();
+								  return false;
+								 }
+								 alert("auroraflame@naver.com으로 메일을 발송해 주시기 바랍니다.");
+								 return false;
+								}
+								</SCRIPT>
+								<form name="formmail" method="get" action="#" onSubmit="return chkMailFrm()">
+								<a name=01></a>
+								<table border="0" cellspacing="0" summary="" class="t_contact">
+									<caption></caption>
+									<colgroup>
+										<col width="80">
+										<col width="">
+									</colgroup>
+									<tbody>
+										<tr>
+											<th>성　함</th>
+											<td class="name">
+												<input type="text" name="senduser">
+											</td>
+										</tr>
+										<tr>
+											<th>연락처</th>
+											<td class="tel">
+												<input type="text" name="phone">
+											</td>
+										</tr>
+										<tr>
+											<th>이메일</th>
+											<td class="email">
+												<input type="text" name="email" ></>
+											</td>
+										</tr>
+										<tr>
+											<th>내　용</th>
+											<td class="content">
+											<textarea name="body"></textarea>
+											</td>
+										</tr>
+									</tbody>
+								</table>
+								<div class="btns">
+									<input type="submit" name="submit" value="문의하기">		
+								</div>
+								</fieldset>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="footer_bottom">
+			<div class="footer_bottom_inner">
+				<h2><img src="img/foot_logo.jpg"></h2>
+				<div class="infoBox">
+					<div class="info">
+						<p>상호 : (주)오로라플레임　｜　대표 : 동헌구　｜　사업자등록번호 : 경기 505-81-85143<br>
+						주소 : 경기도 김포시 양도로 19번길 31, 아도니스의꿈2차, 1311호<br>
+						개인정보관리책임자 : 동헌구<br><br>
+						COPYRIGHT(C) AURORA ALL RIGHTS RESERVED</p>
+					</div>
+				</div>
+				<div class="topbt"><a href="#"><img src="img/topbt.gif"></a></div>
+			</div>
+		</div>
+	</div>      
+	<!-- /FOOTER -->
+</div>
+</body>
+</html>
