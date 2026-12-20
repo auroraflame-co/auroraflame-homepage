@@ -28,23 +28,6 @@
 		document.title = "AURORA";
 		top.document.title = "AURORA - HOPE FOR SOMEONE";
 </script>
-<script async defer  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCSMP-n2nHLgCWSco-hQ8xfgSBd8PEtNUU&callback=initMap"></script>
-<script type="text/javascript">
-var map;
-function initMap() {
-	var myLatLng = {lat: 37.608937, lng: 126.724735};
-	var map = new google.maps.Map(document.getElementById('map_canvas'), {
-    center: {lat: 37.608937, lng: 126.724735},
-    zoom: 16,
-	center: myLatLng
-  });
-var marker = new google.maps.Marker({
-    position: myLatLng,
-    map: map,
-    title: 'AURORA'
-  });
-}
-</script>
 </head>
 <body>
 <div id="wrap">
@@ -427,6 +410,7 @@ var marker = new google.maps.Marker({
 			<div class="box_area">
 				<div class="box">
 					<div class="map" id="map_canvas">
+						<iframe src="https://maps.google.com/maps?q=37.608937,126.724735&amp;z=16&amp;output=embed" title="오시는 길 - (주)오로라플레임" style="width:100%;height:100%;border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 					</div>
 					<div class="info">
 						<div class="inner">
